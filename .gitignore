@@ -1,0 +1,16 @@
+# 依赖与构建产物
+node_modules/
+.next/
+out/
+
+# 测试与本地运行产物
+test-results/
+custom/*.log
+custom/*.err.log
+custom/*.out.log
+
+# 临时工具与二进制
+custom/cloudflared.exe
+
+# 发布临时工作目录
+custom/experiments/git-publish/
